@@ -39,7 +39,7 @@ body {
 }
 
 .header {
-  min-height: 100vh;
+  max-height: 100vh;
   position: relative; 
 }
 
@@ -120,4 +120,38 @@ body {
   max-height: 755px;
   padding-top: 65px;
   padding-right: 40px;
+}
+
+.shoose-color {
+  padding: 45px 0 180px;
+  text-align: center;
+}
+
+.choose-color__title {
+  font-size: 36px;
+  font-weight: 700;
+  max-width: 555px;
+  margin: 0 auto 20px;
+}
+
+.choose-color__text {
+  max-width: 555px;
+  margin: 0 auto 80px;
+}
+
+.choose-color__list {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+}
+
+.choose-color__btn {
+  border-radius: 20px;
+  border: 1px solid #777;
+  padding: 50px 55px;
+}
+
+.choose-color__btn img {
+  max-width: 150px;
+  max-height: 175px;
 }
