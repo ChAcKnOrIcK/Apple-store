@@ -238,3 +238,85 @@ body {
 
 /* ----------------------------------------------------------------------------------------------------------------------
  */
+
+
+.audio {
+  position: relative;
+}
+
+.audio::before {
+  content: '';
+  background: url(../images/audio-bj.jpg);
+  background-repeat: no-repeat;
+  background-position: top center; /*??? мол чтоб бошку типА было видно. */
+  background-size: cover; 
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+}
+
+.audio::after {
+  content: '';
+  position: absolute;
+  background-image: url(../images/sound.png);
+  background-repeat: no-repeat;
+  background-position: bottom center;
+  background-size: cover;
+  bottom: -250px;
+  height: 150vh;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  right: 0;
+  z-index: -1;
+}
+
+.audio__inner {
+  min-height: 200vh;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.audio__box {
+  color: #fff;
+  text-align: center;
+  padding-bottom: 30vh;
+}
+
+.audio__text {
+  width: 300px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  text-transform: uppercase;
+  font-weight: 700;
+  color: #000;
+  background-color: #fff;
+  padding: 15px 58px;
+  border-radius: 30px;
+  margin-top: 25px;
+  cursor: pointer;
+  /* position: relative;
+  z-index: 5; такой вариант если не хочется добавлять бэк через after */
+}
+
+
+
+ /* ----------------------------------------------------------------------------------------------------------------------
+ */
+
+ /* footer */
+
+ .footer {
+  position: relative;
+  z-index: -2;
+  padding: 250px 0 40px;
+  background-color: black; 
+ }
