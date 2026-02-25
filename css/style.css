@@ -241,14 +241,19 @@ body {
 
 
 .audio {
-  position: relative;
+  /* position: relative; */
+  background: url(../images/audio-full.jpg);
+  background-repeat: no-repeat;
+  background-position: top center; /* ??? мол чтоб бошку типА было видно. */
+  background-size: cover; 
 }
 
+/* Вызывает слишком много проблем. Элементы не прокликиваются под псевдоэлементами
 .audio::before {
   content: '';
   background: url(../images/audio-bj.jpg);
   background-repeat: no-repeat;
-  background-position: top center; /*??? мол чтоб бошку типА было видно. */
+  background-position: top center; ??? мол чтоб бошку типА было видно. 
   background-size: cover; 
   position: absolute;
   top: 0;
@@ -275,9 +280,10 @@ body {
   right: 0;
   z-index: -1;
 }
+*/
 
 .audio__inner {
-  min-height: 200vh;
+  min-height: 220vh;
   display: flex;
   align-items: flex-end;
   justify-content: center;
@@ -286,7 +292,7 @@ body {
 .audio__box {
   color: #fff;
   text-align: center;
-  padding-bottom: 30vh;
+  padding-bottom: 50vh;
 }
 
 .audio__text {
@@ -315,8 +321,21 @@ body {
  /* footer */
 
  .footer {
-  position: relative;
-  z-index: -2;
-  padding: 250px 0 40px;
+  padding: 50px 0 40px;
   background-color: black; 
+  color: #fff;
+  text-align: center;
+  font-weight: 700;
+ }
+
+ .footer__text {
+  padding: 20px 0;
+ }
+
+ .footer__list {
+  padding-top: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
  }
