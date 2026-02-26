@@ -133,7 +133,7 @@ body {
  */
 
 
-.shoose-color {
+.choose-color {
   padding: 45px 0 180px;
   text-align: center;
 }
@@ -338,4 +338,165 @@ body {
   justify-content: center;
   align-items: center;
   gap: 20px;
+  flex-wrap: wrap;
  }
+
+/* 
+========================================================================================================================
+*/
+
+@media (max-width: 1469px) {
+  .header__content-images img {
+    max-width: 100%;
+  }
+
+  .choose-color__list {
+    flex-wrap: wrap;
+  }
+
+  .title {
+    font-size: 180px;
+    transform: translate(129px, 29px);  
+  }
+}
+
+@media (max-width: 1349px) {
+  .titile {
+    transform: none;
+    font-size: 140px;
+    padding-top: 20vh;
+    left: 0;
+    right: 0;
+    text-align: center;
+  }
+
+  .title--pod {
+    z-index: 1;
+  }
+
+  .title--s {
+    transform: none;
+  }
+
+  .title--m {
+    transform: none;
+  }
+
+  .title--ax {
+    transform: none;
+  }
+}
+
+@media (max-width: 930px) {
+  .title {
+    position: relative;
+    font-size: 100px;
+    padding-top: 0;
+  }
+
+  .title--m {
+    padding-left: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .choose-color {
+    padding-bottom: 60px;
+  }
+
+  .choose-color__list {
+    gap: 16px;
+  }
+
+  .main__title {
+    font-size: 36px;
+  }
+
+  .composition {
+    margin-bottom: 60px;
+  }
+
+  .case {
+    padding: 60px 0;
+  }
+
+  .energy__title {
+    padding-top: 60px;
+    margin-bottom: 20px;
+  }
+  
+  .energy__num {
+    font-size: 110px;
+    margin-bottom: 20px;
+  }
+
+  .title {
+    font-size: 58px;
+  }
+}
+
+@media (max-width: 560px) {
+  .choose-color {
+    padding-bottom: 40px;
+  }
+
+  .choose-color__text {
+    margin-bottom: 40px;
+  }
+
+  .case {
+    padding: 40px 0;
+  }
+
+  .composition__inner {
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+  }
+
+  .composition__inner-text p {
+    width: 100%;
+    text-align: center;
+  }
+
+  .menu__list  {
+    flex-wrap: wrap;
+    gap: 20px 40px;
+  }
+
+  .menu__item:first-child {
+    margin-left: auto;
+  }
+
+  .menu__item-btn {
+    margin-left: auto;
+  }
+
+  .menu__item-btn button {
+    width: 250px;
+  }
+
+  .header__top {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 414px) {
+  .main__title {
+    font-size: 28px;
+  }
+
+  .energy__num {
+    font-size: 92px;
+  }
+
+  .case img {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 404px) {
+  .title {
+    font-size: 50px;
+  }
+}
